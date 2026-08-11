@@ -654,3 +654,38 @@ margin-bottom:6px;
     }
 
 }
+@media (max-width: 600px) {
+    .window-content {
+        overflow-x: hidden;
+    }
+    .info-section {
+        width: 90% !important;
+        max-width: 330px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    .info-card {
+        width: 100% !important;
+        max-width: 330px !important;
+        box-sizing: border-box;
+    }
+    .window-content h1 {
+        max-width: 100%;
+        font-size: 40px;
+        letter-spacing: 4px;
+        text-align: center;
+    }
+    .window-content > p {
+        font-size: 9px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+    .life-stage,
+    .ending {
+        width: 90% !important;
+        max-width: 330px !important;
+        box-sizing: border-box;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
