@@ -433,36 +433,27 @@ margin-bottom:6px;
 
 .blackhole-grid {
     display: grid !important;
-
     grid-template-columns: 1fr 1fr !important;
-
     gap: 12px !important;
-
     width: 650px !important;
-
     margin-top: 20px;
 }
 
 .blackhole-grid .info-card {
     width: 100% !important;
     min-width: 0 !important;
-
     margin: 0 !important;
 
     padding: 12px !important;
 }
 .blackhole-grid .info-card h2 {
     font-size: 10px;
-
     margin-bottom: 7px;
-
     line-height: 1.5;
 }
 .blackhole-grid .info-card p {
     font-size: 8px;
-
     line-height: 1.5;
-
     color: #7c6a9e;
 }
 .comet-log {
@@ -484,38 +475,28 @@ margin-bottom:6px;
 
 .comet-grid {
     display: grid !important;
-
     grid-template-columns: 1fr 1fr !important;
-
     gap: 12px !important;
-
     width: 650px !important;
-
     margin-top: 20px;
 }
 
 .comet-grid .info-card {
     width: 100% !important;
     min-width: 0 !important;
-
     margin: 0 !important;
-
     padding: 12px !important;
 }
 
 .comet-grid .info-card h2 {
     font-size: 10px;
-
     margin-bottom: 7px;
-
     line-height: 1.5;
 }
 
 .comet-grid .info-card p {
     font-size: 8px;
-
     line-height: 1.5;
-
     color: #7c6a9e;
 }
 
@@ -537,11 +518,8 @@ margin-bottom:6px;
 }
 .upcoming-grid {
     display: grid !important;
-
     grid-template-columns: 1fr 1fr !important;
-
     gap: 14px !important;
-
     width: 650px !important;
 
     margin-top: 20px;
@@ -550,20 +528,16 @@ margin-bottom:6px;
     width: 100% !important;
     min-width: 0 !important;
     margin: 0 !important;
-
     padding: 16px !important;
     min-height: 120px;
 }
 .upcoming-grid .info-card h2 {
     font-size: 11px;
-
     margin-bottom: 9px;
-
     line-height: 1.5;
 }
 .upcoming-grid .info-card p {
     font-size: 8px;
-
     line-height: 1.7;
 
     color: #7c6a9e;
@@ -587,11 +561,8 @@ margin-bottom:6px;
 
 .past-grid {
     display: grid !important;
-
     grid-template-columns: 1fr 1fr !important;
-
     gap: 14px !important;
-
     width: 650px !important;
 
     margin-top: 20px;
@@ -600,25 +571,20 @@ margin-bottom:6px;
 .past-grid .info-card {
     width: 100% !important;
     min-width: 0 !important;
-
     margin: 0 !important;
 
     padding: 16px !important;
-
     min-height: 120px;
 }
 
 .past-grid .info-card h2 {
     font-size: 11px;
-
     margin-bottom: 9px;
-
     line-height: 1.5;
 }
 
 .past-grid .info-card p {
     font-size: 8px;
-
     line-height: 1.7;
 
     color: #7c6a9e;
@@ -656,24 +622,19 @@ margin-bottom:6px;
         gap: 15px;
         margin-top: 40px;
     }
-
     .intro img {
         width: 130px;
         height: 90px;
     }
-
     .definition {
         width: 150px;
     }
-
     .definition h2 {
         font-size: 12px;
     }
-
     .definition p {
         font-size: 8px;
     }
-
     .galaxy-grid,
     .blackhole-grid,
     .comet-grid,
@@ -682,9 +643,6 @@ margin-bottom:6px;
         grid-template-columns: 1fr !important;
         width: 90% !important;
     }
-
-    /* MISSIONS */
-
     .mission-options {
         flex-direction: column;
         align-items: center;
