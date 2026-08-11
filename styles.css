@@ -633,3 +633,66 @@ margin-bottom:6px;
     transform: translateY(-3px);
     box-shadow: 0 0 18px #b9a8dc;
 }
+@media (max-width: 600px) {
+    .home {
+        padding: 15px;
+    }
+    .window {
+        width: 100%;
+        height: 90vh;
+    }
+    .window-content {
+        padding: 20px 10px;
+    }
+    .window-content h1 {
+        font-size: 55px;
+        letter-spacing: 7px;
+    }
+    .window-content > p {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+    .intro {
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .intro img {
+        width: 130px;
+        height: 90px;
+    }
+
+    .definition {
+        width: 150px;
+    }
+
+    .definition h2 {
+        font-size: 12px;
+    }
+
+    .definition p {
+        font-size: 8px;
+    }
+
+    .galaxy-grid,
+    .blackhole-grid,
+    .comet-grid,
+    .upcoming-grid,
+    .past-grid {
+        grid-template-columns: 1fr !important;
+        width: 90% !important;
+    }
+
+    /* MISSIONS */
+
+    .mission-options {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .mission-card {
+        width: 85%;
+    }
+
+}
